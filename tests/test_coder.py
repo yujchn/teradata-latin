@@ -31,8 +31,8 @@ def test_roundtrip_known_chars():
 def test_decode_company_name():
     # 正向构造：GBK 字节按 TD LATIN 映射（等价于 UTF-8 会话读出的乱码）
     mojibake = "".join(chr(TDBYTE_TO_UNICODE.get(b, b)) for b in
-                       "昆山千友工业环保设备有限公司".encode("gbk"))
-    assert decode_td_latin(mojibake) == "昆山千友工业环保设备有限公司"
+                       "某工业环保设备有限公司".encode("gbk"))
+    assert decode_td_latin(mojibake) == "某工业环保设备有限公司"
 
 
 def test_ascii_unchanged():

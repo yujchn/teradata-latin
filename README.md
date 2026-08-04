@@ -36,13 +36,13 @@ con = teradatasql.connect(host='...', user='...', password='...')
 cur = con.cursor()
 cur.execute("SELECT TOP 5 Client_CN_Name FROM pv_pmart.DIM_CLIENT_BASE_INFO")
 for (name,) in cur.fetchall():
-    print(decode_td_latin(name))   # '上海玛仕特国际货运代理有限公司'
+    print(decode_td_latin(name))   # '某国际货运代理有限公司'
 
 # 2) SQL 中文字面量 / 中文参数 -> 编码后嵌入
 lit = encode_td_latin('0未逾期')
 cur.execute("SELECT count(1) FROM t WHERE AR_Overdue_Mth IN ('%s','')" % lit)
 
-name = encode_td_latin('昆山千友工业环保设备有限公司')
+name = encode_td_latin('某工业环保设备有限公司')
 cur.execute("SELECT Client_id FROM t WHERE Client_CN_Name = '%s'" % name)
 ```
 
