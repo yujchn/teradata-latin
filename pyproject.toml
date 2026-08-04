@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "teradata-latin"
-version = "0.1.0"
+version = "0.1.1"
 description = "Teradata LATIN character set codec: recover GBK-encoded Chinese stored in LATIN columns, and encode Chinese for SQL literals (teradatasql UTF-8 session compatible)"
 readme = "README.md"
 requires-python = ">=3.8"

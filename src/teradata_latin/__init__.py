@@ -8,7 +8,7 @@
 from .coder import TDLatinCoder, decode_td_latin, encode_td_latin
 from .mapping import DRIFT_BYTE_COUNT, TDBYTE_TO_UNICODE, UNICODE_TO_TDBYTE
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "decode_td_latin",
     "encode_td_latin",
